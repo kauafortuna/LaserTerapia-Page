@@ -31,7 +31,8 @@ body {
 img {
   display: block;
   max-width: 100%;
-  height: auto;
+  height: 900px;
+  object-position: center 10%;
 }
 a {
   color: inherit;
@@ -266,7 +267,7 @@ header {
 .photo {
   border-radius: 28px;
   overflow: hidden;
-  background: #dfe3ee;
+  background: #021d67;
   position: relative;
 }
 .hero .photo {
@@ -516,7 +517,7 @@ header {
   aspect-ratio: 4/4.4;
 }
 .about .photo img {
-  object-position: 62% 30%;
+  object-position: 5% 25%;
 }
 .about h2 {
   margin-bottom: 1.2rem;
