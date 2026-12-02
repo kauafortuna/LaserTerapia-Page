@@ -248,7 +248,7 @@ header {
   display: grid;
   grid-template-columns: 1.15fr 0.85fr;
   gap: clamp(28px, 5vw, 72px);
-  align-items: end;
+  align-items: start;
 }
 .kicker {
   font-size: 0.95rem;
@@ -517,7 +517,7 @@ header {
   aspect-ratio: 4/4.4;
 }
 .about .photo img {
-  object-position: 51% 25%;
+  object-position: 55% 25%;
 }
 .about h2 {
   margin-bottom: 1.2rem;
